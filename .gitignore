@@ -1,0 +1,9 @@
+# Release files are GitHub release attachments, not files on the main branch.
+/dist/
+*.pkg
+*.pkg.sha256
+*.pkg.release-record.txt
+*.pending-notarization
+*.notarization-log.json
+/THIRD-PARTY-NOTICES.md
+.DS_Store
