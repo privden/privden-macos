@@ -16,15 +16,12 @@ A Mac app that turns your Mac into a private chat server, compatible with
 
 **[privden for macOS — the latest release →](https://github.com/privden/privden-macos/releases/latest)**
 
-Choose the package for your Mac:
+`privden-<version>-aarch64.pkg` — for a Mac with Apple silicon (M1 or later). It comes with a
+`.pkg.sha256` checksum file.
 
-| File | Mac |
-|---|---|
-| `privden-<version>-aarch64.pkg` | A Mac with Apple silicon (M1 or later) |
-| `privden-<version>-x86_64.pkg` | A Mac with an Intel processor |
-
-Not sure which? Apple menu → **About This Mac**: a **Chip** line means Apple silicon, a
-**Processor** line means Intel. Each package comes with a `.pkg.sha256` checksum file.
+Not sure which Mac you have? Apple menu → **About This Mac**: a **Chip** line means Apple silicon,
+a **Processor** line means Intel. privden for Macs with an Intel processor is not published. If you
+have one and need privden on it, write to [support@privden.com](mailto:support@privden.com).
 
 Plans and prices: **[privden.com/pricing](https://privden.com/pricing/)**.
 How to use it: **[the documentation](https://wiki.privden.net/)**.
@@ -40,6 +37,7 @@ There is also a Windows edition and a Linux edition:
 
 | | |
 |---|---|
+| **Mac** | Apple silicon (M1 or later) |
 | **System** | macOS 12 Monterey or later |
 | **Rights** | An administrator account, to install |
 | **Disk** | About 120 MB for the program, plus your messages and files |
@@ -126,8 +124,8 @@ mean:
 ## Bugs and questions
 
 [Issues](https://github.com/privden/privden-macos/issues) are open, for bug reports and questions
-about using privden on a Mac. A useful report says your macOS version, whether your Mac has Apple
-silicon or Intel, the privden version (in **Settings**), what you did, and what happened. Logs are
+about using privden on a Mac. A useful report says your macOS version, the privden version (in
+**Settings**), what you did, and what happened. Logs are
 in `/Library/Application Support/privden/logs`; **Create a report for support…** in the privden
 menu gathers them into a folder. Do not post passwords, keys or private messages.
 
