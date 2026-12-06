@@ -4,6 +4,7 @@
 *.pkg.sha256
 *.pkg.release-record.txt
 *.pending-notarization
+*.pending-record.txt
 *.notarization-log.json
 /THIRD-PARTY-NOTICES.md
 .DS_Store
