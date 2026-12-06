@@ -29,6 +29,13 @@ Not sure which? Apple menu → **About This Mac**: a **Chip** line means Apple s
 Plans and prices: **[privden.com/pricing](https://privden.com/pricing/)**.
 How to use it: **[the documentation](https://wiki.privden.net/)**.
 
+**privden is in public beta, and paid subscriptions are not open yet.** To try a subscription
+before the launch, write to [support@privden.com](mailto:support@privden.com) for a free coupon code.
+
+There is also a Windows edition and a Linux edition:
+**[privden for Windows](https://github.com/privden/privden-windows)** ·
+**[privden for Linux](https://github.com/privden/privden-linux)**.
+
 ### Requirements
 
 | | |

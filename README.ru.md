@@ -28,7 +28,15 @@
 **Процессор** — Intel. К каждому пакету прилагается файл с контрольной суммой `.pkg.sha256`.
 
 Тарифы и цены: **[privden.com/pricing](https://privden.com/pricing/)**.
-Как пользоваться: **[документация](https://wiki.privden.net/)**.
+Как пользоваться: **[документация](https://wiki.privden.net/ru)**.
+
+**privden сейчас в открытом бета-тестировании, платные подписки пока не открыты.** Чтобы
+попробовать подписку до запуска, напишите на [support@privden.com](mailto:support@privden.com) —
+пришлём бесплатный код купона.
+
+Есть и версии для Windows и Linux:
+**[privden для Windows](https://github.com/privden/privden-windows)** ·
+**[privden для Linux](https://github.com/privden/privden-linux)**.
 
 ### Требования
 
@@ -156,7 +164,7 @@ privden — проприетарная программа, она распрос
 
 - [privden.com](https://privden.com) — что такое privden
 - [Тарифы и цены](https://privden.com/pricing/)
-- [Документация](https://wiki.privden.net/)
+- [Документация](https://wiki.privden.net/ru)
 - [CHANGELOG.md](CHANGELOG.md) — история выпусков для macOS (по-английски)
 - [Matrix](https://matrix.org/) — открытый протокол, на котором говорит privden
 - [Tuwunel](https://github.com/matrix-construct/tuwunel) — сервер, который запускает privden
